@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title data-i18n="title">ELYOVII - Graphic Designer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1 data-i18n="title">ELYOVII - Graphic Designer</h1>
+    <nav>
+      <ul>
+        <li><a href="#home" data-i18n="home">Home</a></li>
+        <li><a href="#portfolio" data-i18n="portfolio">Portfolio</a></li>
+        <li><a href="#contact" data-i18n="contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="controls">
+      <select id="language-selector">
+        <option value="en">English</option>
+        <option value="ar">العربية</option>
+      </select>
+      <button id="theme-toggle">Dark Mode</button>
+    </div>
+  </header>
+
+  <section id="home">
+    <h2 data-i18n="welcome">Welcome to my creative world!</h2>
+    <p data-i18n="about-me">I'm a passionate graphic designer with a love for creativity and visual storytelling.</p>
+  </section>
+
+  <section id="portfolio">
+    <h2 data-i18n="my-work">My Projects</h2>
+    <div class="gallery">
+      <img src="images/project1.jpg" alt="Project 1" />
+      <img src="images/project2.jpg" alt="Project 2" />
+      <img src="images/project3.jpg" alt="Project 3" />
+      <img src="images/project4.jpg" alt="Project 4" />
+      <!-- ضيف صور أكتر من عندك -->
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2 data-i18n="contact-me">Contact Me</h2>
+    <form>
+      <input type="text" placeholder="Your Name" data-i18n="name" required />
+      <input type="email" placeholder="Your Email" data-i18n="email" required />
+      <textarea placeholder="Your Message" data-i18n="message" required></textarea>
+      <button type="submit" data-i18n="send">Send Message</button>
+    </form>
+
+    <div class="contact-info">
+      <p>Email: elyovii@example.com</p>
+      <p>Instagram: <a href="https://instagram.com/elyovii" target="_blank">@elyovii</a></p>
+    </div>
+  </section>
+
+  <button id="to-top">⬆️</button>
+
+  <footer>
+    <p data-i18n="footer">© 2025 ELYOVII. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
